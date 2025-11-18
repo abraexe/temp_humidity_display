@@ -1,5 +1,5 @@
-Assignment 3
-Group 05
+Code written as part of ECSE 303 Assignment 2
+Group 05: Abra Giddings, JP Magbitang, Alex Enriquez
 
 For screen.c:
 Follow these steps to run the program:
